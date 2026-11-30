@@ -58,6 +58,7 @@
 | [1288-remove-covered-intervals](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1288-remove-covered-intervals) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1357-apply-discount-every-n-orders](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1386-cinema-seat-allocation) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -391,6 +392,7 @@
 | [0904-fruit-into-baskets](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1189-maximum-number-of-balloons](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1189-maximum-number-of-balloons) |
+| [1357-apply-discount-every-n-orders](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1386-cinema-seat-allocation) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -502,6 +504,7 @@
 | [0155-min-stack](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0901-online-stock-span) |
+| [1357-apply-discount-every-n-orders](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 ## Monotonic Stack
 |  |
 | ------- |
