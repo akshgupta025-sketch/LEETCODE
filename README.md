@@ -52,6 +52,7 @@
 | [0860-lemonade-change](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0904-fruit-into-baskets) |
+| [0994-rotting-oranges](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -367,6 +368,7 @@
 | [0079-word-search](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
+| [0994-rotting-oranges](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
 | [1914-cyclically-rotating-a-grid](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1914-cyclically-rotating-a-grid) |
@@ -653,6 +655,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0662-maximum-width-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0994-rotting-oranges) |
 ## Game Theory
 |  |
 | ------- |
