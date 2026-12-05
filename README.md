@@ -292,6 +292,7 @@
 | [3110-score-of-a-string](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3110-score-of-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3121-count-the-number-of-special-characters-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3614-process-string-with-special-operations-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -439,6 +440,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Trie
 |  |
 | ------- |
@@ -490,6 +492,7 @@
 | [2553-separate-the-digits-in-an-array](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/2553-separate-the-digits-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3838-weighted-word-mapping) |
 | [3925-concatenate-array-with-reverse](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3925-concatenate-array-with-reverse) |
