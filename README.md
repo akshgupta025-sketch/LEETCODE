@@ -600,6 +600,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0662-maximum-width-of-binary-tree) |
 | [0785-is-graph-bipartite](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Counting Sort
 |  |
@@ -649,6 +650,7 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Combinatorics
 |  |
@@ -668,6 +670,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0662-maximum-width-of-binary-tree) |
 | [0785-is-graph-bipartite](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0994-rotting-oranges) |
 ## Game Theory
@@ -703,4 +706,16 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0785-is-graph-bipartite) |
+## Topological Sort
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0802-find-eventual-safe-states) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
