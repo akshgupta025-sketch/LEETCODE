@@ -350,6 +350,7 @@
 | [0070-climbing-stairs](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0231-power-of-two) |
 | [0486-predict-the-winner](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -544,6 +545,7 @@
 | [0231-power-of-two](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/1386-cinema-seat-allocation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -605,6 +607,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -675,6 +678,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/akshgupta025-sketch/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
